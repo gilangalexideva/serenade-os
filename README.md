@@ -25,3 +25,5 @@ just do make run, iso file is coming soon
 ## License
 Distributed under the MIT License. See `LICENSE` for more information.
 
+## info
+it doesnt boot on uefi yet(sad:[) and only on legacy bios, but i will try on making is
