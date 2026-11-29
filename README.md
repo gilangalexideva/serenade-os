@@ -13,7 +13,7 @@ A custom 64-bit operating system built from scratch in C and Assembly.
 - [x] BIOS memory mapping
 - [x] CPU exception & interrupt handling
 - [x] Basic interactive shell
-- [ ] Physical & virtual memory manager (PMM/VMM)
+- [x] Physical & virtual memory manager (PMM/VMM)
 - [ ] Filesystem support (FAT32 / VFS)
 
 ## Building & Running
